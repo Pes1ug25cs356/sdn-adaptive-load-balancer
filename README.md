@@ -244,9 +244,9 @@ Comparative benchmarks were executed under identical workloads (60 total request
 
 | Team Member | USN / Roll No | Primary Responsibilities & Module Ownership |
 | --- | --- | --- |
-| **OM SWAROOP REDDY ATLA** | `[PES1UG25CS356 ]` |lb_controller.py,adaptive_lb.py,dashboard.py  |
-| **NEHA MARIA AUGUSTINE ** | `[PES1UG25CS332]` |topo.py,health_monitor.py,index.html |
-| **NISHANT BASU** | `[PES1UG25CS34]` |server.py,benchmark.py,plot_matrix.py  |
+| **OM SWAROOP REDDY ATLA** | `[PES1UG25CS356 ]` |Designed and implemented the SDN control plane (`lb_controller.py`, `adaptive_lb.py`) with dynamic Least-Connections OpenFlow routing, failover handling, and the Flask telemetry backend (`dashboard.py`).  |
+| **NEHA MARIA AUGUSTINE ** | `[PES1UG25CS332]` |Built the custom 5-host Mininet network topology (`topo.py`), automated Layer 4 TCP health monitoring (`health_monitor.py`), and the real-time web dashboard interface (`index.html`). |
+| **NISHANT BASU** | `[PES1UG25CS348]` |Developed the weighted backend HTTP servers (`server.py`), concurrent load-testing benchmark suite (`benchmark.py`), and automated Static vs. Adaptive performance comparison plots (`plot_metrics.py`).  |
 
 ---
 
